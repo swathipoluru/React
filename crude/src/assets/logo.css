@@ -1,0 +1,14 @@
+body{
+    
+    background-image: url("https://static.vecteezy.com/system/resources/previews/038/811/348/large_2x/ai-generated-beautiful-background-for-jewelry-advertising-free-photo.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.nav{
+    display: flex;
+    justify-content: space-evenly;
+    font-style: italic;
+    color: blue;
+     background: linear-gradient(45deg, #ff9a9e, #fad0c4, #a1c4fd);
+}

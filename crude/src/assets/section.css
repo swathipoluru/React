@@ -1,0 +1,10 @@
+/* Correct CSS */
+h2 {
+    color: white;          /* no quotes */
+    font-style: italic;
+    font-weight: bold;      /* lowercase 'w' */
+    font-size: 24px;        /* lowercase 's' */
+    line-height: 1.8;
+    width: 100%;            
+    display: block;         
+}
